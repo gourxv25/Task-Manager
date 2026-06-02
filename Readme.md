@@ -118,3 +118,7 @@ This project is provided under the MIT License. See the `LICENSE` file (if prese
 ## Contact
 
 If you have questions or want help extending this tool, open an issue or contact the repository owner.
+
+## Resources
+
+- Project roadmap / related reference: https://roadmap.sh/projects/task-tracker
